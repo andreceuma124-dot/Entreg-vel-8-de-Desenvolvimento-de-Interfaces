@@ -4,7 +4,7 @@ Catálogo de personagens de **Rick and Morty**: pesquise por nome, filtre por st
 
 ## 🔗 Deploy
 
-**Acesse o projeto online: [COLE_AQUI_O_LINK_DO_DEPLOY](https://entreg-vel-8-de-desenvolvimento-de-iota.vercel.app)**
+**Acesse o projeto online: (https://entreg-vel-8-de-desenvolvimento-de-iota.vercel.app)**
 
 Repositório: [COLE_AQUI_O_LINK_DO_GITHUB](COLE_AQUI_O_LINK_DO_GITHUB)
 
