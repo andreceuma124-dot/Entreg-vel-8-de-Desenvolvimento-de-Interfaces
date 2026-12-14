@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --color-paper: #eef2f7;
+  --color-ink: #1b1f3b;
+  --color-violet: #5b3fd0;
+  --color-orange: #ff6b35;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
