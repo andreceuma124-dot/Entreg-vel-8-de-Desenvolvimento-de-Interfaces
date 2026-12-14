@@ -70,4 +70,8 @@ src/
 
 > *Qual o impacto de ter um projeto documentado e publicado no seu portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?*
 
-ESCREVA_AQUI_SUA_RESPOSTA
+Ter um projeto documentado e publicado no portfólio muda bastante a forma como o desenvolvedor é visto. Quando eu deixo o projeto no ar, mostro que sei levar uma ideia até o fim: não só programar no meu computador, mas configurar o deploy, resolver erros de build e garantir que tudo funciona para qualquer pessoa que abrir o link. Isso prova que eu consigo entregar um produto de verdade.
+
+A documentação completa isso. Um código sem explicação obriga quem chega a adivinhar o que ele faz. Com um bom README, qualquer pessoa entende o objetivo do projeto, vê as tecnologias usadas, sabe como rodar e enxerga o resultado nos prints. Isso mostra organização, comunicação e cuidado com quem vai trabalhar comigo, que são qualidades muito valorizadas em equipes.
+
+O README é a primeira coisa que um recrutador lê porque ele é a porta de entrada do repositório. O recrutador tem pouco tempo e muitos candidatos para avaliar, e não vai abrir arquivo por arquivo. Em poucos segundos, o README responde o que é o projeto, que tecnologias eu domino e se o código está bem apresentado. Com o link do deploy logo no topo, ele vê o projeto funcionando sem precisar instalar nada.
