@@ -24,7 +24,8 @@ O Multiverso consome a [Rick and Morty API](https://rickandmortyapi.com) (públi
 
 | Desktop | Mobile |
 |---|---|
-| ![Desktop](< />
+| ![Desktop](<<img width="1895" height="903" alt="image" src="https://github.com/user-attachments/assets/19164fb9-54b7-4862-b1d5-acf475be1a57" />
+ />
 
 
 ## Tecnologias
